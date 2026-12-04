@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-24",
+"generated": "2026-12-03",
 "pages": {
 "Algebra2_M1T1L1.html": {
 "subject": "Algebra2",
@@ -1250,6 +1250,206 @@
 "subject": "Geometry",
 "id": "M4T1L1_Mission3",
 "topic": "Geometry M4 T1 L1 Mission 3: Tangent Power"
+},
+"Algebra2_M3T3L1_Mission1.html": {
+"subject": "Algebra2",
+"id": "M3T3L1_Mission1",
+"topic": "Algebra II M3 T3 L1 Mission 1: Like Terms Only"
+},
+"Algebra2_M3T3L1_Mission2.html": {
+"subject": "Algebra2",
+"id": "M3T3L1_Mission2",
+"topic": "Algebra II M3 T3 L1 Mission 2: Multiply It Out"
+},
+"Algebra2_M3T3L2_Mission1.html": {
+"subject": "Algebra2",
+"id": "M3T3L2_Mission1",
+"topic": "Algebra II M3 T3 L2 Mission 1: Pull Out the GCF"
+},
+"Algebra2_M3T3L2_Mission2.html": {
+"subject": "Algebra2",
+"id": "M3T3L2_Mission2",
+"topic": "Algebra II M3 T3 L2 Mission 2: Spot the Structure"
+},
+"Algebra2_M3T3L2_Mission3.html": {
+"subject": "Algebra2",
+"id": "M3T3L2_Mission3",
+"topic": "Algebra II M3 T3 L2 Mission 3: Group and Factor"
+},
+"Algebra2_M3T3L3_Mission1.html": {
+"subject": "Algebra2",
+"id": "M3T3L3_Mission1",
+"topic": "Algebra II M3 T3 L3 Mission 1: Divide It Down"
+},
+"Algebra2_M3T3L3_Mission2.html": {
+"subject": "Algebra2",
+"id": "M3T3L3_Mission2",
+"topic": "Algebra II M3 T3 L3 Mission 2: Cubes Crack Open"
+},
+"Algebra2_M3T3L3_Mission3.html": {
+"subject": "Algebra2",
+"id": "M3T3L3_Mission3",
+"topic": "Algebra II M3 T3 L3 Mission 3: Remainder Reveals"
+},
+"Algebra2_M3T3L4_Mission1.html": {
+"subject": "Algebra2",
+"id": "M3T3L4_Mission1",
+"topic": "Algebra II M3 T3 L4 Mission 1: Root Candidates"
+},
+"Algebra2_M3T3L4_Mission2.html": {
+"subject": "Algebra2",
+"id": "M3T3L4_Mission2",
+"topic": "Algebra II M3 T3 L4 Mission 2: Root Pursuit"
+},
+"Geometry_M4T1L2_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T1L2_Mission1",
+"topic": "Geometry M4 T1 L2 Mission 1: All Circles Are Similar"
+},
+"Geometry_M4T1L2_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T1L2_Mission2",
+"topic": "Geometry M4 T1 L2 Mission 2: How Long Is the Arc?"
+},
+"Geometry_M4T1L2_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T1L2_Mission3",
+"topic": "Geometry M4 T1 L2 Mission 3: Meet the Radian"
+},
+"Geometry_M4T1L3_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T1L3_Mission1",
+"topic": "Geometry M4 T1 L3 Mission 1: Slice of the Circle"
+},
+"Geometry_M4T1L3_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T1L3_Mission2",
+"topic": "Geometry M4 T1 L3 Mission 2: Sector Minus Triangle"
+},
+"Geometry_M4T1L3_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T1L3_Mission3",
+"topic": "Geometry M4 T1 L3 Mission 3: Piece It Together"
+},
+"Geometry_M4T1L4_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T1L4_Mission1",
+"topic": "Geometry M4 T1 L4 Mission 1: Spin a Right Triangle"
+},
+"Geometry_M4T1L4_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T1L4_Mission2",
+"topic": "Geometry M4 T1 L4 Mission 2: Complete the Square"
+},
+"Geometry_M4T1L4_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T1L4_Mission3",
+"topic": "Geometry M4 T1 L4 Mission 3: Scale It Up"
+},
+"Geometry_M4T1L5_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T1L5_Mission1",
+"topic": "Geometry M4 T1 L5 Mission 1: On the Circle?"
+},
+"Geometry_M4T1L5_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T1L5_Mission2",
+"topic": "Geometry M4 T1 L5 Mission 2: Off-Center Circles"
+},
+"Geometry_M4T1L5_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T1L5_Mission3",
+"topic": "Geometry M4 T1 L5 Mission 3: Find the Missing Coordinate"
+},
+"Geometry_M4T2L1_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T2L1_Mission1",
+"topic": "Geometry M4 T2 L1 Mission 1: Spin It"
+},
+"Geometry_M4T2L1_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T2L1_Mission2",
+"topic": "Geometry M4 T2 L1 Mission 2: Stack and Slide"
+},
+"Geometry_M4T2L1_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T2L1_Mission3",
+"topic": "Geometry M4 T2 L1 Mission 3: Stack the Discs"
+},
+"Geometry_M4T2L2_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T2L2_Mission1",
+"topic": "Geometry M4 T2 L2 Mission 1: Put a Cork in It"
+},
+"Geometry_M4T2L2_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T2L2_Mission2",
+"topic": "Geometry M4 T2 L2 Mission 2: Slice It Three Ways"
+},
+"Geometry_M4T2L2_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T2L2_Mission3",
+"topic": "Geometry M4 T2 L2 Mission 3: Count the Faces"
+},
+"Algebra2_M4T1L1_Mission1.html": {
+"subject": "Algebra2",
+"id": "M4T1L1_Mission1",
+"topic": "Algebra II M4 T1 L1 Mission 1: Flip It"
+},
+"Algebra2_M4T1L1_Mission2.html": {
+"subject": "Algebra2",
+"id": "M4T1L1_Mission2",
+"topic": "Algebra II M4 T1 L1 Mission 2: Walls and Gaps"
+},
+"Algebra2_M4T1L1_Mission3.html": {
+"subject": "Algebra2",
+"id": "M4T1L1_Mission3",
+"topic": "Algebra II M4 T1 L1 Mission 3: k Stays the Same"
+},
+"Geometry_M4T2L3_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T2L3_Mission1",
+"topic": "Geometry M4 T2 L3 Mission 1: The One-Third Rule"
+},
+"Geometry_M4T2L3_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T2L3_Mission2",
+"topic": "Geometry M4 T2 L3 Mission 2: Cones from Cylinders"
+},
+"Geometry_M4T2L3_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T2L3_Mission3",
+"topic": "Geometry M4 T2 L3 Mission 3: Spheres and Combo Solids"
+},
+"Algebra2_M4T1L2_Mission1.html": {
+"subject": "Algebra2",
+"id": "M4T1L2_Mission1",
+"topic": "Algebra II M4 T1 L2 Mission 1: Slide the Walls"
+},
+"Algebra2_M4T1L2_Mission2.html": {
+"subject": "Algebra2",
+"id": "M4T1L2_Mission2",
+"topic": "Algebra II M4 T1 L2 Mission 2: Stretch and Flip"
+},
+"Algebra2_M4T1L2_Mission3.html": {
+"subject": "Algebra2",
+"id": "M4T1L2_Mission3",
+"topic": "Algebra II M4 T1 L2 Mission 3: All Four at Once"
+},
+"Geometry_M4T2L4_Mission1.html": {
+"subject": "Geometry",
+"id": "M4T2L4_Mission1",
+"topic": "Geometry M4 T2 L4 Mission 1: Unfold It"
+},
+"Geometry_M4T2L4_Mission2.html": {
+"subject": "Geometry",
+"id": "M4T2L4_Mission2",
+"topic": "Geometry M4 T2 L4 Mission 2: Cones and Spheres"
+},
+"Geometry_M4T2L4_Mission3.html": {
+"subject": "Geometry",
+"id": "M4T2L4_Mission3",
+"topic": "Geometry M4 T2 L4 Mission 3: Hidden Faces"
 }
 }
 }

@@ -1,4 +1,4 @@
-/* SCHEDULE v3: start + due dates, teacher notes, filters and the signed-in student's best scores on the level pages.
+/* SCHEDULE v3.1 (2026-12-04: mission links use their own id, not the lesson's): start + due dates, teacher notes, filters and the signed-in student's best scores on the level pages.
    Needs: lessons.json (repo root), a Schedule tab in the class sheet, Code.gs v2 deployed.
    Fails quiet: if anything cannot load, the page looks exactly as it did before. */
 (function(){
@@ -14,7 +14,8 @@
   var URL_=URLS[subj];
 
   function idOfFile(fn){
-    var m=/_(M\d+T\d+L\d+)/i.exec(fn); if(m) return m[1].toUpperCase();
+    var m=/_(M\d+T\d+L\d+)(?:_Mission(\d+))?/i.exec(fn);   // a mission page has its own id (M#T#L#_Mission#), matching lessons.json and the Schedule tab
+    if(m) return m[1].toUpperCase()+(m[2]?'_Mission'+m[2]:'');
     return fn.replace(/^(Algebra2|Geometry)_/i,'').replace(/(_OnLevel|_Honors)?\.html$/i,'');
   }
   function timed(ms){ var c=('AbortController' in window)?new AbortController():null; if(c) setTimeout(function(){ c.abort(); },ms); return c?c.signal:undefined; }
