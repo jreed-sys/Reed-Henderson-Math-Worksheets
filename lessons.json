@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-03",
+"generated": "2026-12-14",
 "pages": {
 "Algebra2_M1T1L1.html": {
 "subject": "Algebra2",
@@ -1450,6 +1450,126 @@
 "subject": "Geometry",
 "id": "M4T2L4_Mission3",
 "topic": "Geometry M4 T2 L4 Mission 3: Hidden Faces"
+},
+"Algebra2_M4T1L3_Mission1.html": {
+"subject": "Algebra2",
+"id": "M4T1L3_Mission1",
+"topic": "Algebra II M4 T1 L3 Mission 1: Find the Walls"
+},
+"Algebra2_M4T1L3_Mission2.html": {
+"subject": "Algebra2",
+"id": "M4T1L3_Mission2",
+"topic": "Algebra II M4 T1 L3 Mission 2: Function Detective"
+},
+"Algebra2_M4T1L3_Mission3.html": {
+"subject": "Algebra2",
+"id": "M4T1L3_Mission3",
+"topic": "Algebra II M4 T1 L3 Mission 3: Factor to Find Them"
+},
+"Algebra2_M4T1L4_Mission1.html": {
+"subject": "Algebra2",
+"id": "M4T1L4_Mission1",
+"topic": "Algebra II M4 T1 L4 Mission 1: Common Ground"
+},
+"Algebra2_M4T1L4_Mission2.html": {
+"subject": "Algebra2",
+"id": "M4T1L4_Mission2",
+"topic": "Algebra II M4 T1 L4 Mission 2: Build the LCD"
+},
+"Algebra2_M4T1L4_Mission3.html": {
+"subject": "Algebra2",
+"id": "M4T1L4_Mission3",
+"topic": "Algebra II M4 T1 L4 Mission 3: Flip and Cancel"
+},
+"Geometry_M5T1L1_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T1L1_Mission1",
+"topic": "Geometry M5 T1 L1 Mission 1: Spin to Win"
+},
+"Geometry_M5T1L1_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T1L1_Mission2",
+"topic": "Geometry M5 T1 L1 Mission 2: Branch Out"
+},
+"Geometry_M5T1L1_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T1L1_Mission3",
+"topic": "Geometry M5 T1 L1 Mission 3: Count Without Counting"
+},
+"Geometry_M5T1L2_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T1L2_Mission1",
+"topic": "Geometry M5 T1 L2 Mission 1: And Means Multiply"
+},
+"Geometry_M5T1L2_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T1L2_Mission2",
+"topic": "Geometry M5 T1 L2 Mission 2: Flip Out"
+},
+"Geometry_M5T1L2_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T1L2_Mission3",
+"topic": "Geometry M5 T1 L2 Mission 3: No Going Back"
+},
+"Geometry_M5T1L3_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T1L3_Mission1",
+"topic": "Geometry M5 T1 L3 Mission 1: Count It Once"
+},
+"Geometry_M5T1L3_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T1L3_Mission2",
+"topic": "Geometry M5 T1 L3 Mission 2: The Addition Rule"
+},
+"Geometry_M5T1L3_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T1L3_Mission3",
+"topic": "Geometry M5 T1 L3 Mission 3: Or Without Putting Back"
+},
+"Geometry_M5T1L4_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T1L4_Mission1",
+"topic": "Geometry M5 T1 L4 Mission 1: Put It Back?"
+},
+"Geometry_M5T1L4_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T1L4_Mission2",
+"topic": "Geometry M5 T1 L4 Mission 2: Committee or Officers?"
+},
+"Geometry_M5T1L4_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T1L4_Mission3",
+"topic": "Geometry M5 T1 L4 Mission 3: Build a Dinner"
+},
+"Geometry_M5T2L1_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T2L1_Mission1",
+"topic": "Geometry M5 T2 L1 Mission 1: Roll the Grid"
+},
+"Geometry_M5T2L1_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T2L1_Mission2",
+"topic": "Geometry M5 T2 L1 Mission 2: Test for Independence"
+},
+"Geometry_M5T2L1_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T2L1_Mission3",
+"topic": "Geometry M5 T2 L1 Mission 3: Read the Table"
+},
+"Geometry_M5T2L2_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T2L2_Mission1",
+"topic": "Geometry M5 T2 L2 Mission 1: Given Shrinks the Grid"
+},
+"Geometry_M5T2L2_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T2L2_Mission2",
+"topic": "Geometry M5 T2 L2 Mission 2: The Formula"
+},
+"Geometry_M5T2L2_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T2L2_Mission3",
+"topic": "Geometry M5 T2 L2 Mission 3: No Putting Back"
 }
 }
 }
