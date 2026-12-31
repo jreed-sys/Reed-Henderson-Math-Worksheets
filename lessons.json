@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-14",
+"generated": "2026-12-23",
 "pages": {
 "Algebra2_M1T1L1.html": {
 "subject": "Algebra2",
@@ -1570,6 +1570,136 @@
 "subject": "Geometry",
 "id": "M5T2L2_Mission3",
 "topic": "Geometry M5 T2 L2 Mission 3: No Putting Back"
+},
+"Geometry_M5T2L3_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T2L3_Mission1",
+"topic": "Geometry M5 T2 L3 Mission 1: Count the Choices"
+},
+"Geometry_M5T2L3_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T2L3_Mission2",
+"topic": "Geometry M5 T2 L3 Mission 2: Copies and Circles"
+},
+"Geometry_M5T2L3_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T2L3_Mission3",
+"topic": "Geometry M5 T2 L3 Mission 3: Order or Not?"
+},
+"Geometry_M5T2L4_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T2L4_Mission1",
+"topic": "Geometry M5 T2 L4 Mission 1: Make or Miss?"
+},
+"Geometry_M5T2L4_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T2L4_Mission2",
+"topic": "Geometry M5 T2 L4 Mission 2: Pascal's Shortcut"
+},
+"Geometry_M5T2L4_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T2L4_Mission3",
+"topic": "Geometry M5 T2 L4 Mission 3: Roll With the Formula"
+},
+"Geometry_M5T2L5_Mission1.html": {
+"subject": "Geometry",
+"id": "M5T2L5_Mission1",
+"topic": "Geometry M5 T2 L5 Mission 1: Area Is the Odds"
+},
+"Geometry_M5T2L5_Mission2.html": {
+"subject": "Geometry",
+"id": "M5T2L5_Mission2",
+"topic": "Geometry M5 T2 L5 Mission 2: Spin or Keep?"
+},
+"Geometry_M5T2L5_Mission3.html": {
+"subject": "Geometry",
+"id": "M5T2L5_Mission3",
+"topic": "Geometry M5 T2 L5 Mission 3: Dartboard Payday"
+},
+"Algebra2_M1T1L1_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T1L1_Mission1",
+"topic": "Algebra II M1 T1 L1 Mission 1: Distance from Zero"
+},
+"Algebra2_M1T1L1_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T1L1_Mission2",
+"topic": "Algebra II M1 T1 L1 Mission 2: How Far from Average?"
+},
+"Algebra2_M1T1L2_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T1L2_Mission1",
+"topic": "Algebra II M1 T1 L2 Mission 1: Outside Moves"
+},
+"Algebra2_M1T1L2_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T1L2_Mission2",
+"topic": "Algebra II M1 T1 L2 Mission 2: Inside Moves"
+},
+"Algebra2_M1T1L2_Mission3.html": {
+"subject": "Algebra2",
+"id": "M1T1L2_Mission3",
+"topic": "Algebra II M1 T1 L2 Mission 3: Build the Equation"
+},
+"Algebra2_M1T1L3_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T1L3_Mission1",
+"topic": "Algebra II M1 T1 L3 Mission 1: Two Ways to Be Equal"
+},
+"Algebra2_M1T1L3_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T1L3_Mission2",
+"topic": "Algebra II M1 T1 L3 Mission 2: Close Enough"
+},
+"Algebra2_M1T1L3_Mission3.html": {
+"subject": "Algebra2",
+"id": "M1T1L3_Mission3",
+"topic": "Algebra II M1 T1 L3 Mission 3: And or Or?"
+},
+"Algebra2_M1T2L1_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T2L1_Mission1",
+"topic": "Algebra II M1 T2 L1 Mission 1: Which Fare Is Fair?"
+},
+"Algebra2_M1T2L1_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T2L1_Mission2",
+"topic": "Algebra II M1 T2 L1 Mission 2: Three Unknowns"
+},
+"Algebra2_M1T2L1_Mission3.html": {
+"subject": "Algebra2",
+"id": "M1T2L1_Mission3",
+"topic": "Algebra II M1 T2 L1 Mission 3: Loose Change"
+},
+"Algebra2_M1T2L2_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T2L2_Mission1",
+"topic": "Algebra II M1 T2 L2 Mission 1: The Shaded Zone"
+},
+"Algebra2_M1T2L2_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T2L2_Mission2",
+"topic": "Algebra II M1 T2 L2 Mission 2: Max the Profit"
+},
+"Algebra2_M1T2L3_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T2L3_Mission1",
+"topic": "Algebra II M1 T2 L3 Mission 1: Matrix Moves"
+},
+"Algebra2_M1T2L3_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T2L3_Mission2",
+"topic": "Algebra II M1 T2 L3 Mission 2: Solve with an Inverse"
+},
+"Algebra2_M1T2L4_Mission1.html": {
+"subject": "Algebra2",
+"id": "M1T2L4_Mission1",
+"topic": "Algebra II M1 T2 L4 Mission 1: Undo It"
+},
+"Algebra2_M1T2L4_Mission2.html": {
+"subject": "Algebra2",
+"id": "M1T2L4_Mission2",
+"topic": "Algebra II M1 T2 L4 Mission 2: Mirror on y = x"
 }
 }
 }
